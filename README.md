@@ -1,5 +1,5 @@
 # Finsight-Financial-Analytics-Powerbi
-A Power BI financial reporting solution for a Nigerian FMCG distributor. Built as a class case study in data modelling, DAX and financial reporting.
+A Power BI financial reporting solution for a Nigerian FMCG distributor. Built as a class case study in data modelling, DAX and financial reporting. This is my first trial at creating a dashboard for this project.
 ## Contents
 - [Project Overview](#project-overview)
 - [Key Findings](#Key-findings)
